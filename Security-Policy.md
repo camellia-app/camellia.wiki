@@ -1,0 +1,1 @@
+Security policy is located in [`SECURITY.md` file](https://github.com/camellia-app/camellia/blob/main/SECURITY.md).
