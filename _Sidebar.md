@@ -1,0 +1,1 @@
+[How to Contribute](https://github.com/camellia-app/camellia/blob/main/CONTRIBUTING.md)
