@@ -8,7 +8,7 @@ There are plans to release Camellia for [Opera](https://www.opera.com), [Mozilla
 
 ## Legacy versions
 
-Installing legacy versions is not recommeded because they won't receive any updates. And please let us know why you prefer older versions over the newest one 🤔
+Installing legacy versions is not recommended because they won't receive any updates. And please let us know why you prefer older versions over the newest one 🤔
 
 ### 1.9.0
 
