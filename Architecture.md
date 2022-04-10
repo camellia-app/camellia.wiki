@@ -4,7 +4,7 @@ Camellia is a browser extension build with latest versions of [React](https://re
 
 We use abstraction layers to hide implementation details of some low-level APIs such as [extension APIs](https://developer.mozilla.org/en-US/docs/Mozilla/Add-ons/WebExtensions/Browser_support_for_JavaScript_APIs) and [Web APIs](https://developer.mozilla.org/en-US/docs/Web/API).
 
-For example, Storage API may have a lot of different implementations: [local storage](https://developer.mozilla.org/en-US/docs/Mozilla/Add-ons/WebExtensions/API/storage/local), [storage that syncs between installations](https://developer.mozilla.org/en-US/docs/Mozilla/Add-ons/WebExtensions/API/storage/sync), [IndexedDB](https://developer.mozilla.org/en-US/docs/Web/API/IndexedDB_API), also first two examples have different implementations for different runtimes: WebExtensions and Chromium.
+For example, Storage API may have a lot of different implementations: [local storage](https://developer.mozilla.org/en-US/docs/Mozilla/Add-ons/WebExtensions/API/storage/local), [storage that syncs between installations](https://developer.mozilla.org/en-US/docs/Mozilla/Add-ons/WebExtensions/API/storage/sync), [IndexedDB](https://developer.mozilla.org/en-US/docs/Web/API/IndexedDB_API), also first two examples have different implementations for different runtimes: WebExtensions and Chromium. But all these implementations have unified public interface (API) that makes it easier to maintain the codebase and helps our APIs to be predictable and easy to understand. 
 
 React application interacts with all these APIs via [hooks](https://reactjs.org/docs/hooks-intro.html).
 
