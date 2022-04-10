@@ -1,4 +1,4 @@
-This wiki contains documentation for Camellia.
+This wiki contains documentation for Camellia. This documentation may be useful for both regular users and developers who want to contribute to the project.
 
 Topics in the wiki:
 
