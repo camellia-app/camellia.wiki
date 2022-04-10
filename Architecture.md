@@ -1,0 +1,20 @@
+Camellia is a browser extension build with latest versions of [React](https://reactjs.org), [Redux](https://redux.js.org) and [TypeScript](https://www.typescriptlang.org).
+
+## Internal APIs
+
+We use abstraction layers to hide implementation details of some low-level APIs such as [extension APIs](https://developer.mozilla.org/en-US/docs/Mozilla/Add-ons/WebExtensions/Browser_support_for_JavaScript_APIs) and [Web APIs](https://developer.mozilla.org/en-US/docs/Web/API).
+
+For example, Storage API may have a lot of different implementations: [local storage](https://developer.mozilla.org/en-US/docs/Mozilla/Add-ons/WebExtensions/API/storage/local), [storage that syncs between installations](https://developer.mozilla.org/en-US/docs/Mozilla/Add-ons/WebExtensions/API/storage/sync), [IndexedDB](https://developer.mozilla.org/en-US/docs/Web/API/IndexedDB_API), also first two examples have different implementations for different runtimes: WebExtensions and Chromium.
+
+React application interacts with all these APIs via [hooks](https://reactjs.org/docs/hooks-intro.html).
+
+In the future we will provide mocks for most of APIs for simplifying development process, testing and Storybook.
+
+## Supported runtimes
+
+Currently, Camellia supports only 2 runtimes:
+
+- Chromium: [Google Chrome](https://chrome.com), [Opera](https://www.opera.com), [Yandex Browser](https://browser.yandex.com) and other Chromium-based browsers that support installing extensions from [Chrome Web Store](https://chrome.google.com/webstore).
+- WebExtension: [Mozilla Firefox](https://www.mozilla.org/en-US/firefox/new/), [Tor Browser](https://www.torproject.org/download/) and other Firefox-based browsers that support installing extensions from [Add-ons for Firefox](https://addons.mozilla.org/en-US/firefox/) store.
+
+Note: WebExtension support is in progress. Safari support is planned for the future.
