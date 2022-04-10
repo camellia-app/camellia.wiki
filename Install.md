@@ -8,11 +8,11 @@ There are plans to release Camellia for [Opera](https://www.opera.com), [Mozilla
 
 ## Legacy versions
 
+Installing legacy versions is not recommeded because they won't receive any updates. And please let us know why you prefer older versions over the newest one 🤔
+
 ### 1.9.0
 
 If you wish to install Camellia 1.9.0, which was the latest version before 2.0 came out, you should:
 
 1. Download ZIP-archive from [1.9.0 release page](https://github.com/camellia-app/camellia/releases/tag/1.9.0) and extract it in some folder.
 2. Check [how to load unpacked extension into Google Chrome](https://developer.chrome.com/docs/extensions/mv3/getstarted/#unpacked). You will be asked for a path to the directory you extracted the archive to or to `manifest.json` file that was inside the archive.
-
-Please let us know why you prefer older version over new one 🤔
