@@ -6,7 +6,9 @@ You may install Camellia from extension marketplaces:
 
 There are plans to release Camellia for [Opera](https://www.opera.com), [Mozilla Firefox](https://www.mozilla.org/en-US/firefox/new/) and [Safari](https://www.apple.com/safari/) in the future.
 
-## Legacy version (1.9.0)
+## Legacy versions
+
+### 1.9.0
 
 If you wish to install Camellia 1.9.0, which was the latest version before 2.0 came out, you should:
 
