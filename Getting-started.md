@@ -1,5 +1,7 @@
 To start developing Camellia locally, you should build it manually and install it as temporary extension in your browser.
 
+## Building from source code
+
 To do so:
 
 1. Create a fork of the repository if you wish to open PRs.
@@ -30,7 +32,7 @@ To do so:
 
    In all cases you will be asked for path to the `./dist` directory or to the `./dist/manifest.json` file.
 
-## How to reload an extension
+## Reloading an extension
 
 Currently, running webpack watch mode does not refresh your extension, you should do it manually. For example, if you modify some `.tsx` or `.css` files, you will be required to press <kbd>F5</kbd> key or something like that to refresh the page.
 
