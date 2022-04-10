@@ -1,0 +1,1 @@
+The documentation is maintained by core contributors. If you found a typo or have a suggestion, feel free to [open discussion](https://github.com/camellia-app/camellia/discussions/categories/documentation) about it.
