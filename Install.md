@@ -1,5 +1,16 @@
+## Actual version
+
 You may install Camellia from extension marketplaces:
 
 - [Chrome Web Store](https://chrome.google.com/webstore/detail/mamdkoclkocaejomjcaldmlgfgkgalnl): for [Google Chrome](https://chrome.com), [Microsoft Edge](https://www.microsoft.com/en-us/edge), [Yandex Browser](https://browser.yandex.com) and other Chromium-based browsers.
 
 There are plans to release Camellia for [Opera](https://www.opera.com), [Mozilla Firefox](https://www.mozilla.org/en-US/firefox/new/) and [Safari](https://www.apple.com/safari/) in the future.
+
+## Legacy version (1.9.0)
+
+If you wish to install Camellia 1.9.0, which was the latest version before 2.0 came out, you should:
+
+1. Download ZIP-archive from [1.9.0 release page](https://github.com/camellia-app/camellia/releases/tag/1.9.0) and extract it in some folder.
+2. Check [how to load unpacked extension into Google Chrome](https://developer.chrome.com/docs/extensions/mv3/getstarted/#unpacked). You will be asked for a path to the directory you extracted the archive to or to `manifest.json` file that was inside the archive.
+
+Please let us know why you prefer older version over new one 🤔
