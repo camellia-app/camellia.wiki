@@ -7,7 +7,7 @@ Runtimes provide unique low-level extension APIs for interacting with browser li
 - [Chromium](https://developer.chrome.com/docs/extensions/reference/) is a runtime for [Google Chrome](https://chrome.com), [Opera](https://www.opera.com), [Yandex Browser](https://browser.yandex.com) and other Chromium-based browsers that support installing extensions from [Chrome Web Store](https://chrome.google.com/webstore).
 - [WebExtensions](https://developer.mozilla.org/en-US/docs/Mozilla/Add-ons/WebExtensions/API) is a runtime for [Mozilla Firefox](https://www.mozilla.org/en-US/firefox/new/), [Tor Browser](https://www.torproject.org/download/) and other Firefox-based browsers that support installing extensions from [Add-ons for Firefox](https://addons.mozilla.org/en-US/firefox/) store.
 
-Note: WebExtension support is in progress. Safari support is planned for the future.
+Note: WebExtensions support is in progress. Safari support is planned for the future.
 
 ## Internal APIs
 
