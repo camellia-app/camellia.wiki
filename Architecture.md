@@ -30,5 +30,5 @@ We use [@teamsupercell/typings-for-css-modules-loader](https://github.com/TeamSu
 We also define these CSS properties globally for all HTML elements:
 
 - [`all: unset`](https://developer.mozilla.org/en-US/docs/Web/CSS/all) instead of [Reset CSS](https://meyerweb.com/eric/tools/css/reset/) and [Normalize.css](https://necolas.github.io/normalize.css/) to make sure all elements behave like plain `<div>` elements.
-- [`box-sizing: border-box`](https://developer.mozilla.org/en-US/docs/Web/CSS/box-sizing) on all elements to prevent unexpected bugs.
-- By default, `all: unset` resets elements to be inline elements, but it's rare case when we need inline elements in our layout, that's why we also add [`display: block`](https://developer.mozilla.org/en-US/docs/Web/CSS/display) to all elements.
+- Because `all: unset` resets all elements to be inline elements, but it's rare case when we need inline elements in our layout, that's why we also add [`display: block`](https://developer.mozilla.org/en-US/docs/Web/CSS/display) to all elements.
+- [`box-sizing: border-box`](https://developer.mozilla.org/en-US/docs/Web/CSS/box-sizing) on all elements to prevent unexpected layout bugs.
