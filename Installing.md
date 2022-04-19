@@ -46,21 +46,21 @@ To do so:
    TARGET_PLATFORM=chromium npm start
    ```
 
-   The app will be compiled into `./dist` folder.
+   The app will be compiled into `./dist/chromium` or `./dist/webext` folder.
 
 5. To learn how to install the extension into your browser, visit official docs:
    - [Google Chrome](https://developer.chrome.com/docs/extensions/mv3/getstarted/#unpacked)
    - [Mozilla Firefox](https://developer.mozilla.org/en-US/docs/Mozilla/Add-ons/WebExtensions/Your_first_WebExtension#installing)
 
-   In all cases you will be asked for path to the `./dist` directory or to the `./dist/manifest.json` file.
+   In all cases you will be asked for path to the `./dist/{target-platform}` directory or to the `./dist/{target-platform}/manifest.json` file.
 
 ### Reloading an extension
 
 Currently, running webpack watch mode does not refresh your extension, you should do it manually. For example, if you modify some `.tsx` or `.css` files, you will be required to press <kbd>F5</kbd> key or something like that to refresh the page.
 
-In some cases just refreshing the page may not be enough. For example, if `./dist/manifest.json` file will be modified, you won't see changes until you reload the extension manually in your browser's settings. Manual extension reloading is required in case of changing following files:
+In some cases just refreshing the page may not be enough. For example, if `./dist/{target-platform}/manifest.json` file will be modified, you won't see changes until you reload the extension manually in your browser's settings. Manual extension reloading is required in case of changing following files:
 
-- `./dist/manifest.json` file.
+- `./dist/{target-platform}/manifest.json` file.
 - icons specified in manifest file.
 - translation files.
 
