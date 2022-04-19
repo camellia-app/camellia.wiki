@@ -18,3 +18,13 @@ For example, Storage API may have a lot of different implementations: [local sto
 React application interacts with all these APIs via [hooks](https://reactjs.org/docs/hooks-intro.html).
 
 In the future we will provide mocks for most of APIs for simplifying development process, testing and Storybook.
+
+## CSS
+
+For CSS we use vanilla CSS and CSS Modules.
+
+We do not pass arbitrary CSS properties via [`style`](https://developer.mozilla.org/en-US/docs/Web/HTML/Global_attributes/style) attribute. When we need to pass some variable from JavaScript (React) to CSS, we use [CSS custom properties (variables)](https://developer.mozilla.org/en-US/docs/Web/CSS/Using_CSS_custom_properties).
+
+We use [@teamsupercell/typings-for-css-modules-loader](https://github.com/TeamSupercell/typings-for-css-modules-loader) to generate `.d.ts` files for our CSS modules to ensure we use class names that exist and there are no typos.
+
+We globally use [`all: unset`](https://developer.mozilla.org/en-US/docs/Web/CSS/all) instead of [Reset CSS](https://meyerweb.com/eric/tools/css/reset/) and [Normalize.css](https://necolas.github.io/normalize.css/) to make sure all elements behave like plain `<div>` elements. We also globally use [`box-sizing: border-box`](https://developer.mozilla.org/en-US/docs/Web/CSS/box-sizing) on all elements to prevent unexpected bugs.
