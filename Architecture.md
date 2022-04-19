@@ -27,4 +27,8 @@ We do not pass arbitrary CSS properties via [`style`](https://developer.mozilla.
 
 We use [@teamsupercell/typings-for-css-modules-loader](https://github.com/TeamSupercell/typings-for-css-modules-loader) to generate `.d.ts` files for our CSS modules to ensure we use class names that exist and there are no typos.
 
-We globally use [`all: unset`](https://developer.mozilla.org/en-US/docs/Web/CSS/all) instead of [Reset CSS](https://meyerweb.com/eric/tools/css/reset/) and [Normalize.css](https://necolas.github.io/normalize.css/) to make sure all elements behave like plain `<div>` elements. We also globally use [`box-sizing: border-box`](https://developer.mozilla.org/en-US/docs/Web/CSS/box-sizing) on all elements to prevent unexpected bugs.
+We also define these CSS properties globally for all elements:
+
+- [`all: unset`](https://developer.mozilla.org/en-US/docs/Web/CSS/all) instead of [Reset CSS](https://meyerweb.com/eric/tools/css/reset/) and [Normalize.css](https://necolas.github.io/normalize.css/) to make sure all elements behave like plain `<div>` elements.
+- [`box-sizing: border-box`](https://developer.mozilla.org/en-US/docs/Web/CSS/box-sizing) on all elements to prevent unexpected bugs.
+- By default, `all: unset` resets elements to be inline elements, but it's rare case when we need inline elements in our layout, that's why we also add [`display: block`](https://developer.mozilla.org/en-US/docs/Web/CSS/display) to all elements.
