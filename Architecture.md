@@ -35,4 +35,4 @@ We also define these CSS properties globally for all HTML elements:
 
 ## Icons
 
-We use [Google's Material Icons](https://fonts.google.com/icons). Package [@material-design-icons/svg](https://www.npmjs.com/package/@material-design-icons/svg) provides these icons as SVGs.
+We use [Google's Material Icons](https://fonts.google.com/icons?icon.style=Filled&icon.set=Material+Icons). Package [@material-design-icons/svg](https://www.npmjs.com/package/@material-design-icons/svg) provides these icons as SVGs.
