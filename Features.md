@@ -22,4 +22,4 @@ Opens Camellia options (settings) page.
 
 Search allows you to quickly bookmarks by titles or links.
 
-Triggering search field is possible with [keyboard shortcuts](https://github.com/camellia-app/camellia/wiki/Keyboard-Shortcuts#search). If you are on touch screen device without keyboard, you may press the "Search" button in bottom toolbar, you you enabled it in options.
+Triggering search field is possible with [keyboard shortcuts](https://github.com/camellia-app/camellia/wiki/Keyboard-Shortcuts#search). If you are on touch screen device without keyboard, you may press the "Search" button in bottom toolbar, if you enabled it in options.
