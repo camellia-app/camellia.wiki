@@ -1,4 +1,4 @@
-## Actual version
+## Actual stable version
 
 You may install Camellia from extension marketplaces:
 
