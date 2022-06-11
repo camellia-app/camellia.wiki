@@ -6,18 +6,6 @@ You may install Camellia from extension marketplaces:
 
 There are plans to release Camellia for [Opera](https://www.opera.com), [Mozilla Firefox](https://www.mozilla.org/en-US/firefox/new/) and [Safari](https://www.apple.com/safari/) in the future.
 
-## Legacy versions
-
-Installing legacy versions is not recommended because they won't receive any updates. And please let us know why you prefer older versions over the newest one 🤔
-
-### 1.9.0
-
-If you wish to install Camellia 1.9.0, which was the latest version before 2.0 came out, you should:
-
-1. Download `camellia-1.9.0-chrome.zip` file from [1.9.0 release page](https://github.com/camellia-app/camellia/releases/tag/1.9.0).
-2. Extract it to some directory.
-3. Check [how to load unpacked extension into Google Chrome](https://developer.chrome.com/docs/extensions/mv3/getstarted/#unpacked). You will be asked for a path to the directory you extracted the archive to or to `manifest.json` file that was inside the archive.
-
 ## Development version
 
 To start developing Camellia locally, you should build it manually from source code and install it as temporary extension in your browser.
@@ -87,3 +75,15 @@ npm run storybook
 ```
 
 We should try to cover every possible component usage scenario and all edge cases in our stories.
+
+## Legacy versions
+
+Installing legacy versions is not recommended because they won't receive any updates. And please let us know why you prefer older versions over the newest one 🤔
+
+### 1.9.0
+
+If you wish to install Camellia 1.9.0, which was the latest version before 2.0 came out, you should:
+
+1. Download `camellia-1.9.0-chrome.zip` file from [1.9.0 release page](https://github.com/camellia-app/camellia/releases/tag/1.9.0).
+2. Extract it to some directory.
+3. Check [how to load unpacked extension into Google Chrome](https://developer.chrome.com/docs/extensions/mv3/getstarted/#unpacked). You will be asked for a path to the directory you extracted the archive to or to `manifest.json` file that was inside the archive.
