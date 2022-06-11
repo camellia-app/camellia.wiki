@@ -75,3 +75,15 @@ The same problem exists with Redux DevTools and other extensions for development
 You can use standalone version of [react-devtools](https://www.npmjs.com/package/react-devtools), which is basically Electron app running in separate window, but it lacks some features like highlighting rerenders.
 
 In the future we will provide mocks for some of APIs to allow running development version of the app with fake data via `webpack-dev-server`. It will allow us to run the app outside the extension context, so we will be able to use all other extensions to improve out development experience.
+
+### Storybook
+
+We use [Storybook](https://storybook.js.org) for documenting and testing our component library.
+
+Run Storybook locally:
+
+```bash
+npm run storybook
+```
+
+We should try to cover every possible component usage scenario and all edge cases in our stories.
