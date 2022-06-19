@@ -6,6 +6,8 @@ First of all, Camellia is a web application and all hotkeys you use while browsi
 
 - [Google Chrome](https://support.google.com/chrome/answer/157179)
 - [Mozilla Firefox](https://support.mozilla.org/en-US/kb/keyboard-shortcuts-perform-firefox-tasks-quickly)
+- [Yandex Browser](https://browser.yandex.ru/help/useful-features/hotkeys.html)
+- [Microsoft Edge](https://support.microsoft.com/en-us/microsoft-edge/keyboard-shortcuts-in-microsoft-edge-50d3edab-30d9-c7e4-21ce-37fe2713cfad)
 
 ## Camellia-specific hotkeys
 
