@@ -25,7 +25,7 @@ For CSS we use vanilla CSS and CSS Modules.
 
 We do not pass arbitrary CSS properties via [`style`](https://developer.mozilla.org/en-US/docs/Web/HTML/Global_attributes/style) attribute. When we need to pass some variable from JavaScript (React) to CSS, we use [CSS custom properties (variables)](https://developer.mozilla.org/en-US/docs/Web/CSS/Using_CSS_custom_properties).
 
-We use [@teamsupercell/typings-for-css-modules-loader](https://github.com/TeamSupercell/typings-for-css-modules-loader) to generate `.d.ts` files for our CSS modules to ensure we use class names that exist and there are no typos.
+We use [dts-css-modules-loader](https://github.com/Megaputer/dts-css-modules-loader) to generate `.d.ts` files for our CSS modules to ensure we use class names that exist and there are no typos.
 
 We also define these CSS properties globally for all HTML elements:
 
