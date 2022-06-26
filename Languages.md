@@ -16,4 +16,4 @@ To change language in your browser, visit official docs:
 
 ## Contribute new language
 
-Visit "[How to contribute](https://github.com/camellia-app/camellia/wiki/How-to-Contribute)" page to learn about how to add new languages to Camellia.
+Visit "[How to Contribute](https://github.com/camellia-app/camellia/wiki/How-to-Contribute)" page to learn about how to add new languages to Camellia.
