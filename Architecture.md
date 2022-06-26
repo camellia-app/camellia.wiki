@@ -38,3 +38,9 @@ We also define these CSS properties globally for all HTML elements:
 ## Icons
 
 We use [Google's Material Icons](https://fonts.google.com/icons?icon.style=Filled&icon.set=Material+Icons). Package [@material-design-icons/svg](https://www.npmjs.com/package/@material-design-icons/svg) provides these icons as SVGs.
+
+## Favicons
+
+Currently, there are no APIs to access favicons stored in browser. It was only possible in Chromium browsers in manifest V2 with unofficial `chrome://favicons` API. In manifest V3 this API was removed. That's why we use proxy server for favicons until browser vendors will release official API for accessing cached favicons. There are tasks in official bug trackers, we track them in issue [#39](https://github.com/camellia-app/camellia/issues/39). 
+
+As temporary solution we use our own [Website Icon Proxy](https://github.com/camellia-app/website-icon-proxy-worker). This is a [Cloudflare Worker](https://workers.cloudflare.com) - a cloud function that runs on top of Cloudflare network written in TypeScript. This is special proxy that allows Camellia to download and cache favicons in Cloudflare CDN, so it works blazing fast and does not expose anything about Camellia users to websites.
