@@ -14,6 +14,6 @@ To change language in your browser, visit official docs:
 - [Google Chrome](https://support.google.com/chrome/answer/173424)
 - [Mozilla Firefox](https://support.mozilla.org/en-US/kb/use-firefox-another-language)
 
-## Contribute new language
+## Helping us with translations
 
 Visit "[How to Contribute](https://github.com/camellia-app/camellia/wiki/How-to-Contribute)" page to learn about how to add new languages to Camellia.
