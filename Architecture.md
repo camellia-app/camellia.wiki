@@ -51,4 +51,4 @@ Please note that Website Icon Proxy Worker deployed by Camellia maintainers is d
 
 Please read "[Languages](https://github.com/camellia-app/camellia/wiki/Languages)" page to get know what languages we support.
 
-Our translation files are fully compatible with the format used by Chromium and WebExtensions platforms. To read more, it would be good to read an article ["Internationalization" on MDN](https://developer.mozilla.org/en-US/docs/Mozilla/Add-ons/WebExtensions/Internationalization) to understand how they work in WebExtensions.
+Our translation files are fully compatible with the format used by Chromium and WebExtensions platforms. It would be good to read an article ["Internationalization" on MDN](https://developer.mozilla.org/en-US/docs/Mozilla/Add-ons/WebExtensions/Internationalization) to understand how they work in WebExtensions.
