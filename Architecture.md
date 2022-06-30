@@ -46,3 +46,9 @@ Currently, there are no APIs to access favicons stored in browser. It was only p
 As temporary solution we use our own [Website Icon Proxy](https://github.com/camellia-app/website-icon-proxy-worker). This is a [Cloudflare Worker](https://workers.cloudflare.com) - a cloud function that runs on top of Cloudflare network written in TypeScript. This is special proxy that allows Camellia to download and cache favicons in Cloudflare CDN, so it works blazing fast and does not expose anything about Camellia users to websites. We build URLs like `https://website-icons.camellia.app/favicon?domain=google.com` and this URL may be safely used in [`<img>` HTML element](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/img) or [`url()` CSS function](https://developer.mozilla.org/en-US/docs/Web/CSS/url).
 
 Please note that Website Icon Proxy Worker deployed by Camellia maintainers is designed to work only with Camellia, it does not have any SLAs, it does not promise backward compatibility and does not give your any guarantees at all, so you should not use it for your projects. It's open source project, you should deploy your own instance of Website Icon Proxy Worker.
+
+## Internationalization
+
+Please read "[Languages](https://github.com/camellia-app/camellia/wiki/Languages)" page to get know what languages we support.
+
+Our translation files are fully compatible with the format used by Chromium and WebExtensions platforms. To read more, it would be good to read an article ["Internationalization" on MDN](https://developer.mozilla.org/en-US/docs/Mozilla/Add-ons/WebExtensions/Internationalization) to understand how they work in WebExtensions.
