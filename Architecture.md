@@ -6,10 +6,11 @@ Runtimes provide unique low-level extension APIs for interacting with browser li
 
 - [Chromium](https://developer.chrome.com/docs/extensions/reference/) is a runtime for [Google Chrome](https://chrome.com), [Microsoft Edge](https://www.microsoft.com/en-us/edge), [Opera](https://www.opera.com), [Yandex Browser](https://browser.yandex.com) and other Chromium-based browsers that support installing extensions from [Chrome Web Store](https://chrome.google.com/webstore).
 - [WebExtensions](https://developer.mozilla.org/en-US/docs/Mozilla/Add-ons/WebExtensions/API) is a runtime for [Mozilla Firefox](https://www.mozilla.org/en-US/firefox/new/), [Tor Browser](https://www.torproject.org/download/) and other Firefox-based browsers that support installing extensions from [Add-ons for Firefox](https://addons.mozilla.org/en-US/firefox/) store.
+- Mocked Web runtime is a special one used for development purposes only. Just because you can't use browser extensions on other extension pages (which new tab in Camellia is), it allows us to run Camellia as website instead of loading it as a browser extension. It's recommended to use Mocked Web runtime in development and gain benefits from using other extensions like [React Developer Tools](https://github.com/facebook/react/tree/main/packages/react-devtools-extensions) and [Redux RevTools](https://github.com/reduxjs/redux-devtools).
 
 We do not focus on supporting very old browsers. We support browsers whose versions are 1 year old or newer. We may drop support of old browsers in the extension via limiting minimum version in `manifest.json` file. We do not accept bug reports from such old browsers.
 
-Note: WebExtensions support is in progress. Safari support is planned for the future.
+Note: Safari support is planned for the future.
 
 ## Internal APIs
 
