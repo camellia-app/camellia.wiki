@@ -24,7 +24,7 @@ In the future we will provide mocks for most of APIs for simplifying development
 
 ## CSS
 
-For CSS we use vanilla CSS and CSS Modules.
+For CSS we use vanilla CSS and [CSS Modules](https://github.com/css-modules/css-modules).
 
 We do not pass arbitrary CSS properties via [`style`](https://developer.mozilla.org/en-US/docs/Web/HTML/Global_attributes/style) attribute. When we need to pass some variable from JavaScript (React) to CSS, we use [CSS custom properties (variables)](https://developer.mozilla.org/en-US/docs/Web/CSS/Using_CSS_custom_properties).
 
