@@ -24,14 +24,15 @@ To do so:
 
 4. Now you need to compile an app. To compile it, you should decide which extension platform you want to build it for. Platform should be specified in `TARGET_PLATFORM` variable:
 
-   - If it's Mozilla Firefox, the value will be `webext`.
-   - In any other case the value probably will be `chromium`.
+   - In most cases you will want to use `web` platform, because it supports debugging with external browser extensions. It will just start Camellia using webpack DevServer, it will be just like any other website, it won't be browser extension.
+   - If you want to run Camellia as Mozilla Firefox extension, the value will be `webext`.
+   - If you want to run Camellia as extension for any other browser e.g. Google Chrome, use `chromium` value.
    - Safari currently is not supported.
 
    To build an extension, you may start webpack in watch mode:
 
    ```bash
-   TARGET_PLATFORM=chromium npm start
+   TARGET_PLATFORM=web npm start
    ```
 
    The app will be compiled into `./dist/chromium` or `./dist/webext` folder.
@@ -44,7 +45,7 @@ To do so:
 
 ### Reloading an extension
 
-Currently, running webpack watch mode does not refresh your extension, you should do it manually. For example, if you modify some `.tsx` or `.css` files, you will be required to press <kbd>F5</kbd> key or something like that to refresh the page.
+Currently, if you build Camellia as extension and running webpack watch mode, it won't refresh your extension, you should do it manually. For example, if you modify some `.tsx` or `.css` files, you will be required to press <kbd>F5</kbd> key or something like that to refresh the page.
 
 In some cases just refreshing the page may not be enough. For example, if `./dist/{target-platform}/manifest.json` file will be modified, you won't see changes until you reload the extension manually in your browser's settings. Manual extension reloading is required in case of changing following files:
 
@@ -62,7 +63,7 @@ The same problem exists with Redux DevTools and other extensions for development
 
 You can use standalone version of [react-devtools](https://www.npmjs.com/package/react-devtools), which is basically Electron app running in separate window, but it lacks some features like highlighting rerenders.
 
-In the future we will provide mocks for some of APIs to allow running development version of the app with fake data via `webpack-dev-server`. It will allow us to run the app outside the extension context, so we will be able to use all other extensions to improve out development experience.
+It's recommended to develop Camellia using `TARGET_PLATFORM=web` and webpack DevServer. Then you will be able to use all your favourite extensions for debugging purposes.
 
 ### Storybook
 
