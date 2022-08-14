@@ -7,7 +7,7 @@ English is default language.
 
 ## Changing interface language
 
-There are no options to change language within Camellia. Camellia uses the language defined by your browser, and in most cases your browsers uses language defined by your operating system.
+There are no options to change language within Camellia. Camellia uses the language defined by your browser. Most browsers use language defined by your operating system.
 
 To change language in your browser, visit official docs:
 
