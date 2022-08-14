@@ -1,7 +1,7 @@
 Currently, supported by Camellia languages are:
 
-- English
-- Russian
+- 🇺🇸 English
+- 🇷🇺 Russian
 
 English is default language.
 
