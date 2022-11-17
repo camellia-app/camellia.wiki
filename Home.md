@@ -11,6 +11,7 @@ Topics for Camellia contributors:
 
 - [Installing](https://github.com/camellia-app/camellia/wiki/Installing). How to build Camellia from source code and how to run Storybook.
 - [Architecture](https://github.com/camellia-app/camellia/wiki/Architecture). How Camellia works under the hood.
+- [Performance Measurement](https://github.com/camellia-app/camellia/wiki/Performance-Measurement). How do we track performance. 
 - [Unsplash Collection](https://github.com/camellia-app/camellia/wiki/Unsplash-Collection). How to suggest new wallpaper to Camellia.
 - [Languages](https://github.com/camellia-app/camellia/wiki/Languages). What languages Camellia supports and how to change interface language.
 - [How to Contribute](https://github.com/camellia-app/camellia/wiki/How-to-Contribute).
