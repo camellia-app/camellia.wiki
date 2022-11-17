@@ -53,3 +53,18 @@ Please note that Website Icons Proxy instance deployed by Camellia maintainers (
 Please read "[Languages](https://github.com/camellia-app/camellia/wiki/Languages)" page to get know what languages we support.
 
 Our translation files are fully compatible with the format used by Chromium and WebExtensions platforms. It would be good to read an article ["Internationalization" on MDN](https://developer.mozilla.org/en-US/docs/Mozilla/Add-ons/WebExtensions/Internationalization) to understand how they work in WebExtensions.
+
+## Performance Measurement
+
+To provide better experience to our users we collect some performance metrics to understand how smooth Camellia works and to detect any performance degradations. We use [Sentry](https://sentry.io/) for that purpose.
+
+Currently, we track performance of these things:
+
+1. How long it takes to open Camellia and see what happens during the process,
+2. How long React hook is running,
+3. And also we measure some browser events, like clicking a folder bookmark to open popup. 
+
+Resources:
+
+- [Overview of Sentry Performance feature](https://docs.sentry.io/product/performance/)
+- [Documentation for JavaScript SDK](https://docs.sentry.io/platforms/javascript/performance/)
