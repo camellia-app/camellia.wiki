@@ -35,7 +35,7 @@ To do so:
    TARGET_PLATFORM=web npm start
    ```
 
-   The app will be compiled into `./dist/chromium` or `./dist/webext` folder.
+   The app will be compiled into `./dist/{target-platform}` folder.
 
 5. To learn how to install the extension into your browser, visit official docs:
    - [Google Chrome](https://developer.chrome.com/docs/extensions/mv3/getstarted/#unpacked)
