@@ -9,7 +9,7 @@ Topics for Camellia users:
 
 Topics for Camellia contributors:
 
-- [Installing](https://github.com/camellia-app/camellia/wiki/Installing). How to build Camellia from source code and how to run Storybook.
+- [Installing](https://github.com/camellia-app/camellia/wiki/Installing). How to build Camellia from source code.
 - [Architecture](https://github.com/camellia-app/camellia/wiki/Architecture). How Camellia works under the hood.
 - [Unsplash Collection](https://github.com/camellia-app/camellia/wiki/Unsplash-Collection). How to suggest new wallpaper to Camellia.
 - [Languages](https://github.com/camellia-app/camellia/wiki/Languages). What languages Camellia supports and how to change interface language.
