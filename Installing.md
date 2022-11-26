@@ -65,18 +65,6 @@ You can use standalone version of [react-devtools](https://www.npmjs.com/package
 
 It's recommended to develop Camellia using `TARGET_PLATFORM=web` and webpack DevServer. Then you will be able to use all your favourite extensions for debugging purposes.
 
-### Storybook
-
-We use [Storybook](https://storybook.js.org) for documenting and testing our component library.
-
-Run Storybook locally:
-
-```bash
-npm run storybook
-```
-
-We should try to cover every possible component usage scenario and all edge cases in our stories.
-
 ## Legacy versions
 
 Installing legacy versions is not recommended because they won't receive any updates. And please let us know why you prefer older versions over the newest one 🤔
