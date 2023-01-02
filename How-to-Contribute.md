@@ -1,1 +1,1 @@
-Contributing guidelines are located in [`CONTRIBUTING.md` file](https://github.com/camellia-app/camellia/blob/main/CONTRIBUTING.md).
+Contributing guidelines are located in [`CONTRIBUTING.md` file in **camellia-app/.github** repository](https://github.com/camellia-app/.github/blob/main/CONTRIBUTING.md).
