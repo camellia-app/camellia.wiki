@@ -1,0 +1,42 @@
+Camellia's Privacy Policy describes how Camellia collects, uses, and shares your personal data.
+
+## Personal Data We Do Not Collect
+
+We do not collect this data and never will:
+
+- We do not track links you visit
+- We do not track actions you perform on websites you visit
+- We do not collect your bookmarks (their names and links)
+- We do not know about your account data you are authenticated in your browser (your name and email address)
+
+## Personal Data Camellia Collects from You
+
+We strive to collect only the personal data that we need to improve overall experience of our users. All data we collect is depersonalised, it means it's impossible to to use the data we collect to identify you as a person. We do not share collected information with third-parties.
+
+### Chrome Web Store
+
+When you visit our listing in Chrome Web Store the store will collect some information about you, and in our publisher dashboard we will be able to browse some depersonalised information about our users:
+
+- **Weekly users over time.** This is a line chart that shows dynamic of installations amount over the time
+- **Weekly users by region.** A column chart that shows what countries use the extension most
+- **Weekly users by language.** A column chart that shows what languages our users do understand
+- **Weekly users by OS.** A column chart that should what operating systems our users use
+- **Daily users by item version.** This is a stacked column chart that shows what version of the extension our users used at specific days
+- **Enabled vs. disabled.** A pie chart showing how much users enabled and disabled the extension in their browsers
+
+Google also may collect some information about how you use their services. For more information please visit "[Google Privacy Policy](https://policies.google.com/privacy)".
+
+### Sentry
+
+Sentry is a service we use to collect information about errors, it also allows us to measure performance of the app. When you launch Camellia and perform there some actions we collect some performance metrics, and when some error happens we receive automatic error report. All these events may contain following information about you:
+
+- **Extension version**
+- **Event date and time**
+- **Browser name and version**
+- **Operating system name and version**
+- **IP address.** We use IP address only to determine amount of users affected by an error or a performance issue
+- **Error details.** It includes an error message and a code that produced the error
+
+Since error reports collected by Sentry may contain IP addresses we limit access to error reports in Sentry to core maintainers only and we don't share such information with third-parties. 
+
+Sentry also may use collected information. For more information please visit "[Sentry Privacy Policy](https://sentry.io/privacy/)".
