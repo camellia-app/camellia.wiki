@@ -8,6 +8,7 @@ Topics for Camellia users:
 - [Features](https://github.com/camellia-app/camellia/wiki/Features). Actual list of features Camellia offers.
 - [Keyboard shortcuts](https://github.com/camellia-app/camellia/wiki/Keyboard-shortcuts). Hotkeys that Camellia support.
 - [Languages](https://github.com/camellia-app/camellia/wiki/Languages). What languages Camellia supports and how to change interface language.
+- [Privacy Policy](https://github.com/camellia-app/camellia/wiki/Privacy-Policy). What data we collect and how we use it.
 
 Topics for Camellia contributors:
 
