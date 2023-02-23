@@ -34,11 +34,15 @@ All this data stored on Google's side, so they may access your information. For 
 
 ## Google Analytics
 
-We don't have Google Analytics in Camellia installed yet. But we plat to do this later to see how people use the extension and its features to understand our users better. For example, analytics will help us to decide some changes in application design. 
+We don't have Google Analytics in Camellia installed yet. But we plat to do this later to see how people use the extension and its features to understand our users better. For example, analytics will help us to decide some changes in application design.
+
+**Note:** In the future we will provide an option to opt-out from sharing application usage analytics.
 
 ## Sentry
 
 Sentry is a service we use to collect information about errors, it also allows us to measure performance of the app. When you launch Camellia and perform there some actions we collect some performance metrics, and when some error happens we receive automatic error report.
+
+**Note:** In the future we will provide an option to opt-out from sharing error reports and performance metrics.
 
 ### What Data Camellia Maintainers Can Access From Sentry
 
