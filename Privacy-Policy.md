@@ -13,11 +13,11 @@ We do not collect this data and never will:
 
 We strive to collect only the personal data that we need to improve overall experience of our users. All data we collect is depersonalised, it means it's impossible to use the data we collect to identify you as a person. We do not share collected information with third-parties.
 
-### Chrome Web Store
+## Chrome Web Store
 
 Chrome Web Store is a service we use to distribute the browser extension for Chromium-based browsers such as Google Chrome.
 
-#### What Data Camellia Maintainers Can Access From Chrome Web Store
+### What Data Camellia Maintainers Can Access From Chrome Web Store
 
 When you visit our listing in Chrome Web Store the store will collect some information about you, and in our publisher dashboard we will be able to browse some depersonalised information about our users:
 
@@ -28,19 +28,19 @@ When you visit our listing in Chrome Web Store the store will collect some infor
 - **Daily users by item version.** This is a stacked column chart that shows what version of the extension our users used at specific days
 - **Enabled vs. disabled.** A pie chart showing how much users enabled and disabled the extension in their browsers
 
-#### Google Privacy Policy
+### Google Privacy Policy
 
 All this data stored on Google's side, so they may access your information. For more information please read "[Google Privacy Policy](https://policies.google.com/privacy)".
 
-### Google Analytics
+## Google Analytics
 
 We don't have Google Analytics in Camellia installed yet. But we plat to do this later to see how people use the extension and its features to understand our users better. For example, analytics will help us to decide some changes in application design. 
 
-### Sentry
+## Sentry
 
 Sentry is a service we use to collect information about errors, it also allows us to measure performance of the app. When you launch Camellia and perform there some actions we collect some performance metrics, and when some error happens we receive automatic error report.
 
-#### What Data Camellia Maintainers Can Access From Sentry
+### What Data Camellia Maintainers Can Access From Sentry
 
 Automatic error reports and performance metrics may contain following information about you:
 
@@ -53,29 +53,29 @@ Automatic error reports and performance metrics may contain following informatio
 
 Since error reports collected by Sentry may contain IP addresses we limit access to error reports in Sentry to core maintainers only and we don't share such information with third-parties.
 
-#### Sentry Privacy Policy
+### Sentry Privacy Policy
 
 All this data stored on Sentry's side, so they may access your information. For more details please read "[Sentry Privacy Policy](https://sentry.io/privacy/)".
 
-### Cloudflare
+## Cloudflare
 
 Cloudflare is a content delivery network service we use to host some services that require executing code on server-side.
 
 Currently there is only one service deployed called [Unsplash Bridge](https://github.com/camellia-app/unsplash-bridge). This service picks random photos from Unsplash collections. Unsplash Bridge also uses Sentry to track errors. 
 
-#### What Data Camellia Maintainers Can Access From Cloudflare
+### What Data Camellia Maintainers Can Access From Cloudflare
 
 We only have depersonalised chart dashboards about out users. For example, we know geographical spread of people use deployed services, but we can't know their IP addresses.
 
-#### Cloudflare Privacy Policy
+### Cloudflare Privacy Policy
 
 All this data stored on Cloudflare's side, so they may access your information. For more details please read "[Cloudflare Privacy Policy](https://www.cloudflare.com/en-gb/privacypolicy/)".
 
-### Unsplash
+## Unsplash
 
 Unsplash is a photo stock service with permissive license. When you launch Camellia for the first time it will be opened with random photo background loaded from Unsplash. Please read "[Unsplash Collection](https://github.com/camellia-app/camellia/wiki/Unsplash-Collection)" article to know more about how we use Unsplash.
 
-#### What Data Camellia Maintainers Can Access From Unsplash
+### What Data Camellia Maintainers Can Access From Unsplash
 
 We are pretty limited to available information about our users:
 
@@ -85,6 +85,6 @@ We are pretty limited to available information about our users:
 
 We can't access slices about how some categories of users used our Unsplash integration (e.g. there are no ways to access geographic and language slices).
 
-#### Unsplash Privacy Policy
+### Unsplash Privacy Policy
 
 All this data stored on Unsplash's side, so they may access your information. For more details please read "[Unsplash Privacy Policy](https://unsplash.com/privacy)".
