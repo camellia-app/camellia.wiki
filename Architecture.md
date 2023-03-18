@@ -20,8 +20,6 @@ For example, Storage API may have a lot of different implementations: [local sto
 
 React application interacts with all these APIs via [hooks](https://reactjs.org/docs/hooks-intro.html).
 
-In the future we will provide mocks for most of APIs for simplifying development process, testing and Storybook.
-
 ## CSS
 
 For CSS we use vanilla CSS and [CSS Modules](https://github.com/css-modules/css-modules).
