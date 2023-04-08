@@ -64,5 +64,8 @@ To run Camellia in development mode in Safari follow these steps:
    2. Select "Advanced" tab and enable following option: "Show Develop menu in menu bar"
 2. Allow loading unsigned extensions to Safari
    1. If the previous step done, the "Develop" should appear in the Menu Bar: "Develop" -> "Allow Unsigned Extensions" option should be enabled
+3. Enable the extension in Safari
+   1. Open Safari settings, do to this you should click "Safari" -> "Settings..." in Menu Bar
+   2. Select "Extensions" tab and click a checkbox near the extension
 
 // TBD
