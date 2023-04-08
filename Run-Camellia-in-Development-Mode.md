@@ -17,7 +17,7 @@ To do so:
    - In most cases you will want to use `web` platform, because it supports debugging with external browser extensions. It will just start Camellia using webpack DevServer, it will be just like any other website, it won't be browser extension.
    - If you want to run Camellia as Mozilla Firefox extension, the value will be `webext`.
    - If you want to run Camellia as extension for any other browser e.g. Google Chrome, use `chromium` value.
-   - Safari currently is not supported.
+   - Safari currently is not supported. See issue [#497](https://github.com/camellia-app/camellia/issues/497).
 
    To build an extension, you may start webpack in watch mode:
 
@@ -54,18 +54,3 @@ The same problem exists with Redux DevTools and other extensions for development
 You can use standalone version of [react-devtools](https://www.npmjs.com/package/react-devtools), which is basically Electron app running in separate window, but it lacks some features like highlighting rerenders.
 
 It's recommended to develop Camellia using `TARGET_PLATFORM=web` and webpack DevServer. Then you will be able to use all your favourite extensions for debugging purposes.
-
-## Developing for Safari
-
-To run Camellia in development mode in Safari follow these steps:
-
-1. Enable developer tools in Safari
-   1. Open Safari settings, do to this you should click "Safari" -> "Settings..." in Menu Bar
-   2. Select "Advanced" tab and enable following option: "Show Develop menu in menu bar"
-2. Allow loading unsigned extensions to Safari
-   1. If the previous step done, the "Develop" should appear in the Menu Bar: "Develop" -> "Allow Unsigned Extensions" option should be enabled
-3. Enable the extension in Safari
-   1. Open Safari settings, do to this you should click "Safari" -> "Settings..." in Menu Bar
-   2. Select "Extensions" tab and click a checkbox near the extension
-
-// TBD
