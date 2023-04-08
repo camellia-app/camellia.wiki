@@ -10,7 +10,7 @@ Runtimes provide unique low-level extension APIs for interacting with browser li
 
 We do not focus on supporting very old browsers. We support browsers whose versions are 1 year old or newer. We may drop support of old browsers in the extension via limiting minimum version in `manifest.json` file. We do not accept bug reports from such old browsers.
 
-Note: Safari support is planned for the future.
+Note: Safari currently is not supported. See issue [#497](https://github.com/camellia-app/camellia/issues/497).
 
 ## Internal APIs
 
