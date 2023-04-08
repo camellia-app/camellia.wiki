@@ -4,7 +4,7 @@ This wiki contains documentation for Camellia. This documentation may be useful 
 
 Topics for Camellia users:
 
-- [Installing](https://github.com/camellia-app/camellia/wiki/Installing). How to install latest version of Camellia from extension marketplaces, how to build Camellia from source code and how to install legacy versions.
+- [Installing](https://github.com/camellia-app/camellia/wiki/Installing). How to install latest version of Camellia from extension marketplaces and how to install legacy versions.
 - [Features](https://github.com/camellia-app/camellia/wiki/Features). Actual list of features Camellia offers.
 - [Keyboard shortcuts](https://github.com/camellia-app/camellia/wiki/Keyboard-shortcuts). Hotkeys that Camellia support.
 - [Languages](https://github.com/camellia-app/camellia/wiki/Languages). What languages Camellia supports and how to change interface language.
