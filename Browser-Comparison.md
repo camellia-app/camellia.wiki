@@ -7,9 +7,9 @@ Camellia supports multiple runtimes. Each runtime and even browser may have its 
 |Feature                | Chrome | Firefox | Opera | Safari |
 |-----------------------|--------|---------|-------|--------|
 | [`bookmarks` permission](https://developer.mozilla.org/en-US/docs/Mozilla/Add-ons/WebExtensions/manifest.json/permissions) | ✅ | ✅ | ✅ | ⛔️ |
-| `favicon` permission <sup>1</sup> | ✅ | ⚠️ | ⚠️ | ⚠️ |
+| `favicon` permission | ✅ | ⚠️ <sup>1</sup> | ⚠️ <sup>1</sup> | ⚠️ <sup>1</sup> |
 | [`newtab` property in `chrome_url_overrides`](https://developer.mozilla.org/en-US/docs/Mozilla/Add-ons/WebExtensions/manifest.json/chrome_url_overrides) | ✅ | ✅ | ⛔️ | ✅ |
-| [`storage.sync` API](https://developer.mozilla.org/en-US/docs/Mozilla/Add-ons/WebExtensions/API/storage/sync) <sup>2</sup> | ✅ | ✅ | ⚠️ | ⚠️ |
+| [`storage.sync` API](https://developer.mozilla.org/en-US/docs/Mozilla/Add-ons/WebExtensions/API/storage/sync) | ✅ | ✅ | ⚠️ <sup>2</sup> | ⚠️ <sup>2</sup> |
 
 Notes:
 
