@@ -13,5 +13,5 @@ Camellia supports multiple runtimes. Each runtime and even browser may have its 
 
 Notes:
 
-1. [website-icons-proxy](https://github.com/camellia-app/website-icons-proxy) used to serve favicons.
-2. `storage.local` used as a fallback.
+1. [website-icons-proxy](https://github.com/camellia-app/website-icons-proxy) used to serve favicons. It's less accurate than the native API for favicons and requires an internet connection.
+2. `storage.local` used as a fallback. It leads to missing options sync between browsers.
