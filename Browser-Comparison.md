@@ -13,5 +13,5 @@ Camellia supports multiple runtimes. Each runtime and even browser may have its 
 
 Notes:
 
-1. [website-icons-proxy](https://github.com/camellia-app/website-icons-proxy) used as a workaround if there is no permission for accessing stored favicons.
+1. [website-icons-proxy](https://github.com/camellia-app/website-icons-proxy) used to serve favicons.
 2. `storage.local` used as a fallback.
