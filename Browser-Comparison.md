@@ -2,7 +2,7 @@ Camellia supports multiple runtimes. Each runtime and even browser may have its 
 
 * ✅ — supported
 * ⚠️ — not supported, but have workaround
-* ⛔️ — not supported, it's a blocker
+* ⛔️ — it's not possible to support the browser because of this
 
 |Feature                | Chrome | Firefox | Opera | Safari |
 |-----------------------|--------|---------|-------|--------|
