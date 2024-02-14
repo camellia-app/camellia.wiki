@@ -5,7 +5,7 @@ You may install Camellia from extension marketplaces:
 - [Chrome Web Store](https://chrome.google.com/webstore/detail/mamdkoclkocaejomjcaldmlgfgkgalnl): for [Google Chrome](https://chrome.com), [Microsoft Edge](https://www.microsoft.com/en-us/edge), [Yandex Browser](https://browser.yandex.com) and other Chromium-based browsers.
 - [Add-ons for Firefox](https://addons.mozilla.org/en-US/firefox/addon/camellia-app/): for [Mozilla Firefox](https://www.mozilla.org/firefox/), [Tor Browser](https://www.torproject.org/download/) and other browsers based on Firefox.
 
-There are plans to release Camellia for other browsers, but it is not possible yet. See milestone for [Safari](https://github.com/camellia-app/camellia/milestone/3) for details.
+There are plans to release Camellia for other browsers, but it is not possible yet. See "[Browser Comparison](https://github.com/camellia-app/camellia/wiki/Browser-Comparison)" page for details.
 
 ## Legacy versions
 
