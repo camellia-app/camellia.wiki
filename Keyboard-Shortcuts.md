@@ -19,6 +19,7 @@ Search that allows you finding bookmarks and folders.
 
 | Shortcut                              | Shortcut (MacOS)                               | Action                                    |
 | ------------------------------------- | ---------------------------------------------- | ------------------------------------------|
+| <kbd>Ctrl</kbd> + <kbd>K</kbd>        | <kbd>Command ⌘</kbd> + <kbd>K</kbd>            | Open search                               |
 | <kbd>Ctrl</kbd> + <kbd>F</kbd>        | <kbd>Command ⌘</kbd> + <kbd>F</kbd>            | Open search                               |
 | <kbd>Ctrl</kbd> + <kbd>G</kbd>        | <kbd>Command ⌘</kbd> + <kbd>G</kbd>            | Open search                               |
 | any character key | any character key | Open search and fill it with pressed character |                                           |
