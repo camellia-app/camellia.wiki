@@ -1,5 +1,3 @@
-![Camellia Chrome Web Store Promo (large)](https://user-images.githubusercontent.com/12474739/219944342-48a4cc0d-20e9-4c77-8e32-f19bc26431f7.png)
-
 This wiki contains documentation for Camellia. This documentation may be useful for both regular users and developers who want to contribute to the project.
 
 Topics for Camellia users:
